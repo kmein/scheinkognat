@@ -1,0 +1,20 @@
+{
+  "id": "palaiya-palaios",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "பழைய",
+      "translit": "paḻaiya",
+      "gloss": "alt"
+    },
+    {
+      "lang": "grc",
+      "script": "παλαιός",
+      "translit": "palaiós",
+      "gloss": "alt",
+      "etymology": "zu πάλαι *pálai* „vor alters“"
+    }
+  ],
+  "contributor": "kfm",
+  "added": "2026-11-29"
+}

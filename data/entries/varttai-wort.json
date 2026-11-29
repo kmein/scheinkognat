@@ -1,0 +1,20 @@
+{
+  "id": "varttai-wort",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "வார்த்தை",
+      "translit": "vārttai",
+      "gloss": "Wort",
+      "etymology": "< skt. वार्ता *vārtā* „Kunde, Nachricht“, zu वृत् *vṛt* „sich drehen, geschehen“ < uridg. \\*wert-"
+    },
+    {
+      "lang": "deu",
+      "script": "Wort",
+      "etymology": "< urgerm. \\*wurdą < uridg. \\*wr̥dʰh₁om, vgl. lat. *verbum*"
+    }
+  ],
+  "comment": "Beide indogermanisch, aber von verschiedenen Wurzeln: *vārtā* gehört zu dt. *werden*.",
+  "contributor": "kfm",
+  "added": "2026-11-29"
+}
