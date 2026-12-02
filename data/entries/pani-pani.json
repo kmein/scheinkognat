@@ -1,0 +1,26 @@
+{
+  "id": "pani-pani",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "பனி",
+      "translit": "paṉi",
+      "gloss": "Tau, Nebel, Kälte",
+      "etymology": "dravidisch, vgl. mal. *pani* „Tau, Fieber“, kann. *pani* „Tropfen“ (DEDR 4035)"
+    },
+    {
+      "lang": "hin",
+      "script": "पानी",
+      "translit": "pānī",
+      "gloss": "Wasser",
+      "etymology": "< skt. पानीय *pānīya* „trinkbar; Wasser“, zu पा *pā* „trinken“ < uridg. \\*peh₃- (CDIAL 8082)"
+    }
+  ],
+  "comment": "Tam. *paṉṉīr* „Rosenwasser“ ist *paṉi* + *nīr* „Wasser“.",
+  "contributor": "kfm",
+  "added": "2026-12-02",
+  "sources": [
+    "Burrow & Emeneau, A Dravidian Etymological Dictionary, 2nd edition, no. 4035",
+    "Turner, A Comparative Dictionary of the Indo-Aryan Languages, no. 8082"
+  ]
+}
