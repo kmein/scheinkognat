@@ -1,0 +1,23 @@
+{
+  "id": "vellam-welle",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "வெள்ளம்",
+      "translit": "veḷḷam",
+      "gloss": "Flut, Überschwemmung",
+      "etymology": "dravidisch, vgl. mal. *veḷḷam* „Wasser“, tel. *velli* „Strom, Flut“ (DEDR 5503)"
+    },
+    {
+      "lang": "deu",
+      "script": "Welle",
+      "gloss": "Welle, Woge",
+      "etymology": "< ahd. *wella*, zu *wallen* < uridg. \\*wel- „drehen, wälzen“"
+    }
+  ],
+  "contributor": "kfm",
+  "added": "2026-12-02",
+  "sources": [
+    "Burrow & Emeneau, A Dravidian Etymological Dictionary, 2nd edition, no. 5503"
+  ]
+}
