@@ -5,7 +5,7 @@
       "lang": "sqi",
       "script": "mal",
       "gloss": "Berg",
-      "etymology": "< uralb. \\*mala, vgl. rum. *mal* „Ufer“ (Substratwort), lett. *mala* „Rand, Ufer“"
+      "etymology": "< uralb. \\*mala, vgl. lit. *mala* „Land“, lett. *mala* „Ufer“; daraus entlehnt rum. *mal* „Ufer“"
     },
     {
       "lang": "tam",
@@ -18,7 +18,8 @@
   "contributor": "kfm",
   "added": "2026-12-04",
   "sources": [
-    "Orel, Albanian Etymological Dictionary, 1998, s.v. mal",
+    "Orel, Albanian Etymological Dictionary, 1998, p. 243",
+    "https://archive.org/details/albanian-etymological-dictionary",
     "Burrow & Emeneau, A Dravidian Etymological Dictionary, 2nd edition, no. 4742"
   ]
 }
