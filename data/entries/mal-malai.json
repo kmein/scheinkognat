@@ -1,0 +1,24 @@
+{
+  "id": "mal-malai",
+  "forms": [
+    {
+      "lang": "sqi",
+      "script": "mal",
+      "gloss": "Berg",
+      "etymology": "< uralb. \\*mala, vgl. rum. *mal* „Ufer“ (Substratwort), lett. *mala* „Rand, Ufer“"
+    },
+    {
+      "lang": "tam",
+      "script": "மலை",
+      "translit": "malai",
+      "gloss": "Berg, Hügel",
+      "etymology": "dravidisch, vgl. mal. *mala* „Berg, Hochland“, tel. *mala* „Berg“, brah. *mash* „Hügel, Berg“; vgl. skt. *malaya-* „die Westghats“ (DEDR 4742)"
+    }
+  ],
+  "contributor": "kfm",
+  "added": "2026-12-04",
+  "sources": [
+    "Orel, Albanian Etymological Dictionary, 1998, s.v. mal",
+    "Burrow & Emeneau, A Dravidian Etymological Dictionary, 2nd edition, no. 4742"
+  ]
+}
