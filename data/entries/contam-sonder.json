@@ -1,0 +1,21 @@
+{
+  "id": "contam-sonder",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "சொந்தம்",
+      "translit": "contam",
+      "gloss": "eigen, Eigentum, Verwandtschaft",
+      "etymology": "Etymologie unsicher; adjektivisch *conta* „eigen“"
+    },
+    {
+      "lang": "deu",
+      "script": "sonder",
+      "gloss": "ohne, abseits",
+      "etymology": "< ahd. *suntar*, got. *sundrō* < uridg. \\*sn̥-tero- „getrennt“, zu \\*sen-; vgl. ai. *sanutár* „abseits“, gr. *áter* „ohne“"
+    }
+  ],
+  "comment": "Zufällige Lautähnlichkeit. Auch semantisch gibt es einen Anklang: dt. *besonder-* hieß „abgesondert“, dann „eigen“, und tam. *conta* heißt „eigen“. Der Weg ist aber ein anderer („getrennt“ → „für sich“ → „eigen“ gegenüber „zugehörig“ → „eigen“).",
+  "contributor": "kfm",
+  "added": "2026-12-09"
+}
