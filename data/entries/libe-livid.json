@@ -1,0 +1,25 @@
+{
+  "id": "libe-livid",
+  "forms": [
+    {
+      "lang": "cop",
+      "script": "ⲗⲓⲃⲉ",
+      "translit": "libe",
+      "gloss": "verrückt sein, wahnsinnig sein; Wahnsinn",
+      "etymology": "< demot. *lbj*"
+    },
+    {
+      "lang": "eng",
+      "script": "livid",
+      "gloss": "bleigrau, fahl; wutentbrannt",
+      "etymology": "< frz. *livide* < lat. *līvidus* „bläulich“, zu *līvēre* „bläulich sein“ < uridg. \\*sleiH- „bläulich“; vgl. dt. *Schlehe*, slaw. \\*sliva „Pflaume“"
+    }
+  ],
+  "comment": "Zufällige Lautähnlichkeit. Auch der Sinn klingt an: engl. *livid* heißt umgangssprachlich „außer sich vor Wut“, kopt. *libe* „wahnsinnig sein“. Das englische Wort meint aber ursprünglich eine Hautfarbe (blaue Flecken, dann Zorn der Blässe), das koptische hat damit nichts zu tun.",
+  "contributor": "kfm",
+  "added": "2026-12-11",
+  "sources": [
+    "https://coptic-dictionary.org/entry.py?tla=C1562",
+    "https://coptic-dictionary.org/entry.py?tla=C1563"
+  ]
+}
