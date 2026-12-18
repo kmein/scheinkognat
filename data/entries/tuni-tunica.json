@@ -1,0 +1,20 @@
+{
+  "id": "tuni-tunica",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "துணி",
+      "translit": "tuṇi",
+      "gloss": "Stoff, Kleidung",
+      "etymology": "zu *tuṇi* „abschneiden“: „abgeschnittenes Stück (Tuch)“"
+    },
+    {
+      "lang": "lat",
+      "script": "tunica",
+      "gloss": "Untergewand",
+      "etymology": "semitisches Lehnwort, vgl. hebr. כֻּתֹּנֶת *kuttṓnet*, aram. *kittūnā*; daraus auch gr. χιτών *khitṓn*"
+    }
+  ],
+  "contributor": "kfm",
+  "added": "2026-12-18"
+}
