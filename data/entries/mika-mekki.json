@@ -1,0 +1,26 @@
+{
+  "id": "mika-mekki",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "மிக",
+      "translit": "mika",
+      "gloss": "viel, sehr",
+      "etymology": "Infinitiv von *miku* „übersteigen, viel sein“"
+    },
+    {
+      "lang": "hit",
+      "translit": "mekki",
+      "gloss": "viel"
+    },
+    {
+      "lang": "got",
+      "script": "𐌼𐌹𐌺𐌹𐌻𐍃",
+      "translit": "mikils",
+      "gloss": "groß",
+      "etymology": "wie heth. *mekki* < uridg. \\*meǵh₂- „groß“; vgl. gr. μέγας *mégas*"
+    }
+  ],
+  "contributor": "kfm",
+  "added": "2026-12-18"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "porkalam-pokal",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "பொற்கலம்",
+      "translit": "poṟkalam",
+      "gloss": "Goldgefäß",
+      "etymology": "*poṉ* „Gold“ + *kalam* „Gefäß“"
+    },
+    {
+      "lang": "deu",
+      "script": "Pokal",
+      "etymology": "< ital. *boccale* „Krug“ < spätlat. *baucalis* < gr. βαύκαλις *baúkalis* „Kühlgefäß“"
+    }
+  ],
+  "contributor": "kfm",
+  "added": "2026-12-18"
+}
