@@ -1,0 +1,26 @@
+{
+  "id": "un-un",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "உன்",
+      "translit": "uṉ",
+      "gloss": "dein, dich (Obliquus von *nī* „du“)",
+      "etymology": "< mitteltam. *nuṉ* < *niṉ* < urdrav. \\*nin-"
+    },
+    {
+      "lang": "udi",
+      "script": "ун",
+      "translit": "un",
+      "gloss": "du",
+      "etymology": "< kaukas.-alban. *vun* „du“"
+    }
+  ],
+  "contributor": "kfm",
+  "added": "2026-12-24",
+  "sources": [
+    "Vorošil Gukasjan, *Udinsko-azerbajdžansko-russkij slovar’*, Baku 1974, S. 213",
+    "https://en.wiktionary.org/wiki/உன்",
+    "https://en.wiktionary.org/wiki/ун"
+  ]
+}
