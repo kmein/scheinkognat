@@ -13,14 +13,9 @@
       "script": "cool",
       "gloss": "kühl",
       "etymology": "< ae. *cōl*, zu uridg. \\*gel- „kalt“"
-    },
-    {
-      "lang": "deu",
-      "script": "kalt",
-      "etymology": "< urgerm. \\*kaldaz, zu uridg. \\*gel- „kalt“"
     }
   ],
-  "comment": "*cool* und *kalt* sind miteinander (und mit *chill*) verwandt, nicht aber mit *kuḷir*.",
+  "comment": "*cool* ist mit *chill* verwandt, nicht aber mit *kuḷir*.",
   "contributor": "kfm",
   "added": "2026-12-24",
   "sources": [
