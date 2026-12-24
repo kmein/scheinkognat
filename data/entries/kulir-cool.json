@@ -1,0 +1,29 @@
+{
+  "id": "kulir-cool",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "குளிர்",
+      "translit": "kuḷir",
+      "gloss": "kühl sein; Kälte",
+      "etymology": "dravidisch, vgl. mal. *kuḷir*, kann. *kuḷir* „kalt sein“ (DEDR 1834)"
+    },
+    {
+      "lang": "eng",
+      "script": "cool",
+      "gloss": "kühl",
+      "etymology": "< ae. *cōl*, zu uridg. \\*gel- „kalt“"
+    },
+    {
+      "lang": "deu",
+      "script": "kalt",
+      "etymology": "< urgerm. \\*kaldaz, zu uridg. \\*gel- „kalt“"
+    }
+  ],
+  "comment": "*cool* und *kalt* sind miteinander (und mit *chill*) verwandt, nicht aber mit *kuḷir*.",
+  "contributor": "kfm",
+  "added": "2026-12-24",
+  "sources": [
+    "Burrow & Emeneau, *A Dravidian Etymological Dictionary*, Oxford 1984, Nr. 1834: https://dsal.uchicago.edu/cgi-bin/app/burrow_query.py?qs=kuḷir&searchhws=yes"
+  ]
+}
