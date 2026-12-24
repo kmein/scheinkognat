@@ -1,0 +1,33 @@
+{
+  "id": "akai-ago",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "அகை",
+      "translit": "akai",
+      "gloss": "treiben (nur lexikographisch)",
+      "etymology": "dravidisch, sonst „zerbrechen, schlagen“ (DEDR 16)"
+    },
+    {
+      "lang": "lat",
+      "script": "agō",
+      "gloss": "treiben, führen",
+      "etymology": "< uridg. \\*h₂eǵ- „treiben“"
+    },
+    {
+      "lang": "grc",
+      "script": "ἄγω",
+      "translit": "ágō",
+      "gloss": "führen, treiben",
+      "etymology": "< uridg. \\*h₂eǵ- „treiben“"
+    }
+  ],
+  "comment": "Pavanar leitet lat. *agō*, gr. *ágō* und isl. *aka* von tam. *akai*, *ukai* ab.",
+  "contributor": "kfm",
+  "added": "2026-12-24",
+  "sources": [
+    "Devaneya Pavanar, *The Primary Classical Language of the World*, Katpadi 1966, S. 235",
+    "Burrow & Emeneau, *A Dravidian Etymological Dictionary*, Oxford 1984",
+    "*The Drowned Continent and the First Language*, 2026, Kap. 4, Nr. 4"
+  ]
+}

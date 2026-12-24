@@ -1,0 +1,26 @@
+{
+  "id": "amar-amo",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "அமர்",
+      "translit": "amar",
+      "gloss": "wünschen, begehren",
+      "etymology": "dravidisch, vgl. kann., tel., tulu, toda (DEDR 162)"
+    },
+    {
+      "lang": "lat",
+      "script": "amō",
+      "gloss": "ich liebe",
+      "etymology": "ungeklärt"
+    }
+  ],
+  "comment": "Pavanar leitet lat. *amō*, *amor* von tam. *amar* ab.",
+  "contributor": "kfm",
+  "added": "2026-12-24",
+  "sources": [
+    "Devaneya Pavanar, *The Primary Classical Language of the World*, Katpadi 1966, S. 236",
+    "Burrow & Emeneau, *A Dravidian Etymological Dictionary*, Oxford 1984",
+    "*The Drowned Continent and the First Language*, 2026, Kap. 4, Nr. 2"
+  ]
+}

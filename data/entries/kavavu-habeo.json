@@ -1,0 +1,30 @@
+{
+  "id": "kavavu-habeo",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "கவவு",
+      "translit": "kavavu",
+      "gloss": "umarmen, enthalten"
+    },
+    {
+      "lang": "lat",
+      "script": "habeō",
+      "gloss": "haben",
+      "etymology": "wohl < uridg. \\*gʰeh₁bʰ- „greifen“"
+    },
+    {
+      "lang": "eng",
+      "script": "have",
+      "gloss": "haben",
+      "etymology": "< urgerm. \\*habjaną < uridg. \\*kap- „fassen“"
+    }
+  ],
+  "comment": "Pavanar leitet lat. *capiō*, *habeō* und die germanischen *haben*-Verben von tam. *kavavu* ab.",
+  "contributor": "kfm",
+  "added": "2026-12-24",
+  "sources": [
+    "Devaneya Pavanar, *The Primary Classical Language of the World*, Katpadi 1966, S. 287",
+    "*The Drowned Continent and the First Language*, 2026, Kap. 4, Nr. 8"
+  ]
+}

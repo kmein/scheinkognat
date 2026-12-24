@@ -1,0 +1,27 @@
+{
+  "id": "amam-amen",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "ஆமாம்",
+      "translit": "āmām",
+      "gloss": "ja",
+      "etymology": "verdoppeltes *ām* „ja“, zu *ā-* „sein, werden“ (DEDR 333)"
+    },
+    {
+      "lang": "heb",
+      "script": "אָמֵן",
+      "translit": "ʾāmēn",
+      "gloss": "gewiss, so sei es",
+      "etymology": "zur Wurzel *ʾ-m-n* „fest, zuverlässig sein“"
+    }
+  ],
+  "comment": "Tamil Chinthanaiyalar Peravai leitet *Amen* von tam. *ām* + *ām* ab.",
+  "contributor": "kfm",
+  "added": "2026-12-24",
+  "sources": [
+    "Tamil Chinthanaiyalar Peravai, „Jesus on the Cross, Spoke Tamil“, YouTube 2014: https://youtube.com/watch?v=QP8GryCeHCw",
+    "Burrow & Emeneau, *A Dravidian Etymological Dictionary*, Oxford 1984",
+    "*The Drowned Continent and the First Language*, 2026, Kap. 4, Nr. 14"
+  ]
+}

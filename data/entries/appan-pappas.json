@@ -1,0 +1,26 @@
+{
+  "id": "appan-pappas",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "அப்பன்",
+      "translit": "appaṉ",
+      "gloss": "Vater",
+      "etymology": "Lallwort, vgl. tel., kann. *appa*, mal. *appan*"
+    },
+    {
+      "lang": "grc",
+      "script": "πάππας",
+      "translit": "páppas",
+      "gloss": "Papa",
+      "etymology": "Lallwort"
+    }
+  ],
+  "comment": "Pavanar leitet gr. *páppas*, lat. *papa* und engl. *pope* von tam. *appaṉ* ab.",
+  "contributor": "kfm",
+  "added": "2026-12-24",
+  "sources": [
+    "Devaneya Pavanar, *The Primary Classical Language of the World*, Katpadi 1966, S. 236",
+    "*The Drowned Continent and the First Language*, 2026, Kap. 4, Nr. 5"
+  ]
+}

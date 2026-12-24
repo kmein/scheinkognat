@@ -1,0 +1,25 @@
+{
+  "id": "kottai-castrum",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "கோட்டை",
+      "translit": "kōṭṭai",
+      "gloss": "Festung",
+      "etymology": "< indoar. *kōṭṭa-* „Festung“ (CDIAL 3500)"
+    },
+    {
+      "lang": "lat",
+      "script": "castrum",
+      "gloss": "befestigter Ort",
+      "etymology": "< urital. \\*kastrom, zu uridg. \\*ḱes- „abschneiden“"
+    }
+  ],
+  "comment": "Pavanar leitet lat. *castrum* und ae. *ċeaster* von tam. *kōṭṭai* ab.",
+  "contributor": "kfm",
+  "added": "2026-12-24",
+  "sources": [
+    "Devaneya Pavanar, *The Primary Classical Language of the World*, Katpadi 1966, S. 287",
+    "*The Drowned Continent and the First Language*, 2026, Kap. 4, Nr. 7"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "takkar-doctor",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "தக்கார்",
+      "translit": "takkār",
+      "gloss": "die Würdigen",
+      "etymology": "zu *taku* „angemessen, würdig sein“ (DEDR 3005)"
+    },
+    {
+      "lang": "lat",
+      "script": "doctor",
+      "gloss": "Lehrer",
+      "etymology": "zu *docēre* „lehren“"
+    }
+  ],
+  "comment": "Ma. So. Victor leitet engl. *doctor* von tam. *takkār* ab.",
+  "contributor": "kfm",
+  "added": "2026-12-24",
+  "sources": [
+    "Sanchayan Kulasegaram, „The term ‘Doctor’ finds its origins in the Tamil word ‘thaķār’“, SBS Tamil 2024 (Interview mit Ma. So. Victor)",
+    "Burrow & Emeneau, *A Dravidian Etymological Dictionary*, Oxford 1984",
+    "*The Drowned Continent and the First Language*, 2026, Kap. 4, Nr. 21"
+  ]
+}

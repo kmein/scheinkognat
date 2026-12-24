@@ -1,0 +1,27 @@
+{
+  "id": "cavu-ta-ni-sabachthani",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "சாவு தா நீ",
+      "translit": "cāvu tā nī",
+      "gloss": "Tod, gib du",
+      "etymology": "*cāvu* „Tod“ (DEDR 2426), *tā* „geben“, *nī* „du“ (DEDR 3684)"
+    },
+    {
+      "lang": "arc",
+      "script": "שְׁבַקְתַּנִי",
+      "translit": "šĕḇaqtanī",
+      "gloss": "du hast mich verlassen",
+      "etymology": "zu *šbq* „verlassen“, mit *-t* (2. Sg.) und *-anī* „mich“"
+    }
+  ],
+  "comment": "Tamil Chinthanaiyalar Peravai liest *elōi elōi lema sabachthani* (Mk 15,34) als Tamil.",
+  "contributor": "kfm",
+  "added": "2026-12-24",
+  "sources": [
+    "Tamil Chinthanaiyalar Peravai, „Jesus on the Cross, Spoke Tamil“, YouTube 2014: https://youtube.com/watch?v=QP8GryCeHCw",
+    "Burrow & Emeneau, *A Dravidian Etymological Dictionary*, Oxford 1984",
+    "*The Drowned Continent and the First Language*, 2026, Kap. 4, Nr. 13"
+  ]
+}

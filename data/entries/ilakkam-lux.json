@@ -1,0 +1,26 @@
+{
+  "id": "ilakkam-lux",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "இலக்கம்",
+      "translit": "ilakkam",
+      "gloss": "Glanz, Licht",
+      "etymology": "zu *ilaṅku* „leuchten“ (DEDR 829)"
+    },
+    {
+      "lang": "lat",
+      "script": "lūx",
+      "gloss": "Licht",
+      "etymology": "< uridg. \\*lewk- „leuchten“"
+    }
+  ],
+  "comment": "Pavanar leitet lat. *lūx*, gr. *leukós* und engl. *light* von tam. *ilakkam* ab.",
+  "contributor": "kfm",
+  "added": "2026-12-24",
+  "sources": [
+    "Devaneya Pavanar, *The Primary Classical Language of the World*, Katpadi 1966, S. 280",
+    "Burrow & Emeneau, *A Dravidian Etymological Dictionary*, Oxford 1984",
+    "*The Drowned Continent and the First Language*, 2026, Kap. 4, Nr. 6"
+  ]
+}

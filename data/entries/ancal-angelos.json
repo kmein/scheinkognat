@@ -1,0 +1,26 @@
+{
+  "id": "ancal-angelos",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "அஞ்சல்",
+      "translit": "añcal",
+      "gloss": "Poststation, Post",
+      "etymology": "vgl. mal. *añcal*; sonst ungeklärt"
+    },
+    {
+      "lang": "grc",
+      "script": "ἄγγελος",
+      "translit": "ángelos",
+      "gloss": "Bote",
+      "etymology": "schon myk. *a-ke-ro*; wohl Lehnwort unbekannter Herkunft"
+    }
+  ],
+  "comment": "Pavanar leitet gr. *ángelos*, lat. *angelus*, engl. *angel* von tam. *añcal* ab.",
+  "contributor": "kfm",
+  "added": "2026-12-24",
+  "sources": [
+    "Devaneya Pavanar, *The Primary Classical Language of the World*, Katpadi 1966, S. 235",
+    "*The Drowned Continent and the First Language*, 2026, Kap. 4, Nr. 3"
+  ]
+}
