@@ -1311,5 +1311,14 @@
       19.72,
       -96.97
     ]
+  },
+  "udi": {
+    "name": "Udisch",
+    "rtl": false,
+    "glottocode": "udii1243",
+    "coords": [
+      40.9,
+      47.7236
+    ]
   }
 }

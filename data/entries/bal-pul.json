@@ -1,0 +1,26 @@
+{
+  "id": "bal-pul",
+  "forms": [
+    {
+      "lang": "cop",
+      "script": "ⲃⲁⲗ",
+      "translit": "bal",
+      "gloss": "Auge",
+      "etymology": "< demot. *bl* < äg. *br* „die beiden Augen“"
+    },
+    {
+      "lang": "udi",
+      "script": "пул",
+      "translit": "pul",
+      "gloss": "Auge",
+      "etymology": "< kaukas.-alban. *pul* < urlesg. \\*ʔʷil"
+    }
+  ],
+  "contributor": "kfm",
+  "added": "2026-12-24",
+  "sources": [
+    "Hyde Clarke, *Memoir on the Comparative Grammar of Egyptian, Coptic, & Ude*, London: Trübner 1873",
+    "https://en.wiktionary.org/wiki/ⲃⲁⲗ",
+    "https://en.wiktionary.org/wiki/пул"
+  ]
+}
