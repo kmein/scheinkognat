@@ -1,0 +1,27 @@
+{
+  "id": "ican-isa",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "ஈசன்",
+      "translit": "īcaṉ",
+      "gloss": "Herr, Gott; Śiva",
+      "etymology": "< skt. *īśa* „Herr“"
+    },
+    {
+      "lang": "ara",
+      "script": "عيسى",
+      "translit": "ʿĪsā",
+      "gloss": "Jesus",
+      "etymology": "wohl < syr. *Īšōʿ*"
+    }
+  ],
+  "comment": "Tamil Chinthanaiyalar Peravai leitet *ʿĪsā* von tam. *īcaṉ* ab (Folie „Eesan -> Eesa“).",
+  "contributor": "kfm",
+  "added": "2026-12-24",
+  "sources": [
+    "Tamil Chinthanaiyalar Peravai, „Jesus on the Cross, Spoke Tamil“, YouTube 2014: https://youtube.com/watch?v=QP8GryCeHCw",
+    "Tamil Lexicon, S. 374: https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?page=374",
+    "*The Drowned Continent and the First Language*, 2026, Quellenverzeichnis"
+  ]
+}

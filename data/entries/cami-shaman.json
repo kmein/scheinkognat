@@ -1,0 +1,26 @@
+{
+  "id": "cami-shaman",
+  "forms": [
+    {
+      "lang": "tam",
+      "script": "சாமி",
+      "translit": "cāmi",
+      "gloss": "Gott, Herr",
+      "etymology": "< skt. *svāmin* „Herr“"
+    },
+    {
+      "lang": "eng",
+      "script": "shaman",
+      "gloss": "Schamane",
+      "etymology": "über russ. *šaman* aus ewenk. *šaman*"
+    }
+  ],
+  "comment": "Tamil Chinthanaiyalar Peravai leitet *shaman* von tam. *cāmi* ab.",
+  "contributor": "kfm",
+  "added": "2026-12-24",
+  "sources": [
+    "Tamil Chinthanaiyalar Peravai, „சிவன் (பாகம் 1)“, YouTube 2017: https://youtube.com/watch?v=UF7AVTrBqk4",
+    "Tamil Lexicon, S. 1377: https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?page=1377",
+    "*The Drowned Continent and the First Language*, 2026, Quellenverzeichnis"
+  ]
+}
